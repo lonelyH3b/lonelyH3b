@@ -49,7 +49,7 @@ I design and ship backend services, automate workflows between tools and APIs, a
 
 ## Get in Touch
 
-Open to freelance and collaboration work. Reach me through [Upwork](https://www.upwork.com/freelancers/~01ce74d7beb1364b4f), [Discord](https://discord.com/users/rakin235)  or [Bluesky](https://bsky.app/profile/lonelyh3b.bsky.social).
+Open to freelance and collaboration work. Reach me through [Upwork](https://www.upwork.com/freelancers/~01ce74d7beb1364b4f), [Discord](https://discord.gg/cx8saJdvB)  or [Bluesky](https://bsky.app/profile/lonelyh3b.bsky.social).
 
 <!--
 Keywords: backend developer, automation engineer, Python developer, FastAPI, Django,
